@@ -1,7 +1,7 @@
 ## Contents
 
 1. [Installation](###installation)
-2. [Pre-commit testing](###pre-commit testing)
+2. [Pre-commit testing](###pre-commit)
 
 ### Installation
 Installation and local launch process process is described in [README.md](https://github.com/blockchain/blockchain-wallet-v4-frontend/blob/development/README.md)
