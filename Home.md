@@ -9,4 +9,4 @@ Here you can get info about:
 _The wiki is WIP, you are welcome to contribute!_
 
 ### Contents
-1. Starter guide
+1. [Starter guide](https://github.com/blockchain/blockchain-wallet-v4-frontend/wiki/Starter-guide)
