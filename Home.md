@@ -11,7 +11,10 @@
 * [General]()
 * [Imports]()
 
-### Localization
+### Languages/Localization
+* [Overview]()
+* [Translations]()
+* [Langauges]()
 
 ### Features
 * [Lockbox]()
