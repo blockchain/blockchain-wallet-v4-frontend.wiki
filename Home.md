@@ -4,17 +4,16 @@
 * [Starter Guide](https://github.com/blockchain/blockchain-wallet-v4-frontend/wiki/Starter-guide)
 
 ### Architecture
-* [General]()
+* [Architecture Overview]()
 
 ### Coding Styles
 * [Best Practices]()
-* [General]()
-* [Imports]()
+* [Styled Components]()
+* [Testing]()
 
 ### Languages/Localization
-* [Overview]()
-* [Translations]()
-* [Langauges]()
+* [Wallet Language Overview]()
+* [Managing Translations]()
 
 ### Features
 * [Lockbox]()
