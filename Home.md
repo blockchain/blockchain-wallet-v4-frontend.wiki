@@ -1,12 +1,22 @@
 ## Blockchain web wallet
 
-Welcome to blockchain wallet wiki
-Here you can get info about:
+### Onboarding/Setup
+* [Starter Guide](https://github.com/blockchain/blockchain-wallet-v4-frontend/wiki/Starter-guide)
 
-* Development instructions
-* Explanation on how complex code parts work
+### Architecture
+* [General]()
 
-_The wiki is WIP, you are welcome to contribute!_
+### Coding Styles
+* [Best Practices]()
+* [General]()
+* [Imports]()
 
-### Contents
-1. [Starter guide](https://github.com/blockchain/blockchain-wallet-v4-frontend/wiki/Starter-guide)
+### Localization
+
+### Features
+* [Lockbox]()
+* [The Pit]()
+* [Swap/KYC]()
+
+### Further Reading
+
