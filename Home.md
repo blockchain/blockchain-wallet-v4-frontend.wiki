@@ -21,5 +21,6 @@
 * [Swap/KYC]()
 
 ### Further Reading
+* [Functional Programming Jargon](https://github.com/hemanth/functional-programming-jargon)
 * [Professor Frisby's Mostly Adequate Guide to Functional Programming](https://mostly-adequate.gitbooks.io/mostly-adequate-guide/)
 * [Your data is Loading... (Overview of Remote Types)](https://medium.com/@jaumepernas/your-data-is-loading-1425c6b76bf0)
