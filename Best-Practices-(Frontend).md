@@ -54,7 +54,7 @@ The data/components folder contains redux modules that correspond to scenes and 
 * `reducers.ts` -> Slice of state for the component. [Example](https://github.com/blockchain/blockchain-wallet-v4-frontend/blob/development/packages/blockchain-wallet-v4-frontend/src/data/components/borrow/reducers.ts)
 * `sagaRegister.ts` -> Registering action types and sagas. [Example](https://github.com/blockchain/blockchain-wallet-v4-frontend/blob/development/packages/blockchain-wallet-v4-frontend/src/data/components/borrow/sagaRegister.ts)
 * `sagas.ts` -> Collection of action side effects. [Example](https://github.com/blockchain/blockchain-wallet-v4-frontend/blob/development/packages/blockchain-wallet-v4-frontend/src/data/components/borrow/sagas.ts)
-* `sagas.utils.ts` (optional) -> Collection of reusable utility functions. [Example] (https://github.com/blockchain/blockchain-wallet-v4-frontend/blob/development/packages/blockchain-wallet-v4-frontend/src/data/components/borrow/sagas.utils.ts)
+* `sagas.utils.ts` (optional) -> Collection of reusable utility functions. [Example](https://github.com/blockchain/blockchain-wallet-v4-frontend/blob/development/packages/blockchain-wallet-v4-frontend/src/data/components/borrow/sagas.utils.ts)
 * `selectors.ts` -> Collection of selector functions for accessing slices of state. [Example](https://github.com/blockchain/blockchain-wallet-v4-frontend/blob/development/packages/blockchain-wallet-v4-frontend/src/data/components/borrow/selectors.ts)
 * `types.ts` -> Collection of types for component. [Example](https://github.com/blockchain/blockchain-wallet-v4-frontend/blob/development/packages/blockchain-wallet-v4-frontend/src/data/components/borrow/types.ts)
 
