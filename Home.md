@@ -7,6 +7,7 @@
 * [Architecture Overview](https://github.com/blockchain/blockchain-wallet-v4-frontend/wiki/Architecture-Overview)
 
 ### Coding Styles
+* [Helpful .tsx Snippets](https://github.com/blockchain/blockchain-wallet-v4-frontend/wiki/Helpful-.tsx-Snippets)
 * [Best Practices]()
 * [Styled Components]()
 * [Testing]()
