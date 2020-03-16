@@ -16,10 +16,47 @@ The majority of work in the web wallet happens in [blockchain-wallet-v4-frontend
   * [services](#services)
   * [store](#store)
 
-### Assets
+### [assets](https://github.com/blockchain/blockchain-wallet-v4-frontend/tree/development/packages/blockchain-wallet-v4-frontend/src/assets) 
 
 This  directory contains locale resources and images
 
 * `images`
 * `locales`
+
+### [components](https://github.com/blockchain/blockchain-wallet-v4-frontend/tree/development/packages/blockchain-wallet-v4-frontend/src/components)
+
+This directory contains shared/reusable components across the project. Don't be too eager to add components here, to qualify as a shared/reusable component you should be using it in at least 3 places.
+
+* `Alerts`
+* `Announcements`
+* `Balances`
+* ...
+
+### [data](https://github.com/blockchain/blockchain-wallet-v4-frontend/tree/development/packages/blockchain-wallet-v4-frontend/src/data)
+
+The **data** folder contains different redux modules specific to the front-end behavior.
+
+It also encapsulates the redux modules available in the core.
+
+* `alerts`
+* `analytics`
+* `auth`
+* `balance`
+* (components)[#components]
+* ...
+
+### [data/components](https://github.com/blockchain/blockchain-wallet-v4-frontend/tree/development/packages/blockchain-wallet-v4-frontend/src/data/components)
+
+The data/components folder contains redux modules that correspond to scenes and modals in the frontend. Each folder must contain the following files:
+
+* `actions.ts`
+* `actionTypes.ts`
+* `model.ts`
+* `reducers.ts`
+* `sagaRegister.ts`
+* `sagas.ts`
+* `sagas.utils.ts` (optional)
+* `selectors.ts`
+* `types.ts`
+
 
