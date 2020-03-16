@@ -12,7 +12,7 @@
 * [Testing]()
 
 ### Languages/Localization
-* [Wallet Language Overview]()
+* [Localization](https://github.com/blockchain/blockchain-wallet-v4-frontend/wiki/Localization)
 * [Managing Translations]()
 
 ### Further Reading
