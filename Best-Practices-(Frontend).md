@@ -59,10 +59,13 @@ The data/components folder contains redux modules that correspond to scenes and 
   - used for registering action types and sagas. [Example](https://github.com/blockchain/blockchain-wallet-v4-frontend/blob/development/packages/blockchain-wallet-v4-frontend/src/data/components/borrow/sagaRegister.ts)
 * `sagas.ts`
   - collection of side effects for actions. [Example](https://github.com/blockchain/blockchain-wallet-v4-frontend/blob/development/packages/blockchain-wallet-v4-frontend/src/data/components/borrow/sagas.ts)
+  - required when an action has to compute some data, or when a flow of actions has to be executed
 * `sagas.utils.ts` (optional)
   - collection of reusable utility functions. [Example](https://github.com/blockchain/blockchain-wallet-v4-frontend/blob/development/packages/blockchain-wallet-v4-frontend/src/data/components/borrow/sagas.utils.ts)
 * `selectors.ts`
   - collection of selector functions for accessing slices of state. [Example](https://github.com/blockchain/blockchain-wallet-v4-frontend/blob/development/packages/blockchain-wallet-v4-frontend/src/data/components/borrow/selectors.ts)
+  - no transformation of data at this stage
+  - scoped to what the reducer is handling and no more
 * `types.ts`
   - collection of types for component. [Example](https://github.com/blockchain/blockchain-wallet-v4-frontend/blob/development/packages/blockchain-wallet-v4-frontend/src/data/components/borrow/types.ts)
 
