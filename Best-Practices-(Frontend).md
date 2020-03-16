@@ -47,16 +47,15 @@ It also encapsulates the redux modules available in the core.
 
 ### [data/components](https://github.com/blockchain/blockchain-wallet-v4-frontend/tree/development/packages/blockchain-wallet-v4-frontend/src/data/components)
 
-The data/components folder contains redux modules that correspond to scenes and modals in the frontend. Each folder must contain the following files:
+The data/components folder contains redux modules that correspond to scenes and modals in the frontend. Each folder should contain the following:
 
-* `actions.ts`
-* `actionTypes.ts`
-* `model.ts`
-* `reducers.ts`
-* `sagaRegister.ts`
-* `sagas.ts`
-* `sagas.utils.ts` (optional)
-* `selectors.ts`
-* `types.ts`
+* `actions.ts` -> Collection of action creators. [Example](https://github.com/blockchain/blockchain-wallet-v4-frontend/blob/development/packages/blockchain-wallet-v4-frontend/src/data/components/borrow/actions.ts)
+* `actionTypes.ts` -> Collection of action types. [Example](https://github.com/blockchain/blockchain-wallet-v4-frontend/blob/development/packages/blockchain-wallet-v4-frontend/src/data/components/borrow/actionTypes.ts)
+* `reducers.ts` -> Slice of state for the component. [Example](https://github.com/blockchain/blockchain-wallet-v4-frontend/blob/development/packages/blockchain-wallet-v4-frontend/src/data/components/borrow/reducers.ts)
+* `sagaRegister.ts` -> Registering action types and sagas. [Example](https://github.com/blockchain/blockchain-wallet-v4-frontend/blob/development/packages/blockchain-wallet-v4-frontend/src/data/components/borrow/sagaRegister.ts)
+* `sagas.ts` -> Collection of action side effects. [Example](https://github.com/blockchain/blockchain-wallet-v4-frontend/blob/development/packages/blockchain-wallet-v4-frontend/src/data/components/borrow/sagas.ts)
+* `sagas.utils.ts` (optional) -> Collection of reusable utility functions. [Example] (https://github.com/blockchain/blockchain-wallet-v4-frontend/blob/development/packages/blockchain-wallet-v4-frontend/src/data/components/borrow/sagas.utils.ts)
+* `selectors.ts` -> Collection of selector functions for accessing slices of state. [Example](https://github.com/blockchain/blockchain-wallet-v4-frontend/blob/development/packages/blockchain-wallet-v4-frontend/src/data/components/borrow/selectors.ts)
+* `types.ts` -> Collection of types for component. [Example](https://github.com/blockchain/blockchain-wallet-v4-frontend/blob/development/packages/blockchain-wallet-v4-frontend/src/data/components/borrow/types.ts)
 
 
