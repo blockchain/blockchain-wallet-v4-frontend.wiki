@@ -4,7 +4,7 @@
 * [Starter Guide](https://github.com/blockchain/blockchain-wallet-v4-frontend/wiki/Starter-guide)
 
 ### Architecture
-* [Architecture Overview]()
+* [Architecture Overview](https://github.com/blockchain/blockchain-wallet-v4-frontend/wiki/Architecture-Overview)
 
 ### Coding Styles
 * [Best Practices]()
