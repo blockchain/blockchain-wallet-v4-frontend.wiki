@@ -32,6 +32,20 @@ This directory contains shared/reusable components across the project. Don't be 
 * `Balances`
 * ...
 
+#### What can I add here ?
+
+Any component that
+* behaves the same way
+* looks similar, but needs to be reused in different pages or modals.
+
+#### What can't I add here ?
+
+Any component that
+* is too specific
+* has different behaviors
+* you think is only going to be used once in the project
+  * In that case, your custom component should live inside your page/modal
+
 ### [data](https://github.com/blockchain/blockchain-wallet-v4-frontend/tree/development/packages/blockchain-wallet-v4-frontend/src/data)
 
 The **data** folder contains different redux modules specific to the front-end behavior.
