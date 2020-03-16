@@ -15,11 +15,6 @@
 * [Wallet Language Overview]()
 * [Managing Translations]()
 
-### Features
-* [Lockbox]()
-* [The Pit]()
-* [Swap/KYC]()
-
 ### Further Reading
 * [Functional Programming Jargon](https://github.com/hemanth/functional-programming-jargon)
 * [Professor Frisby's Mostly Adequate Guide to Functional Programming](https://mostly-adequate.gitbooks.io/mostly-adequate-guide/)
