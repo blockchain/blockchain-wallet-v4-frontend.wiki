@@ -1,5 +1,3 @@
-# Wallet V4 - Localization guidelines
-
 ## Introduction
 * The project is using the popular **react-intl** package for localization
 * Take a look at [this address](https://github.com/yahoo/react-intl/wiki) to get more details
