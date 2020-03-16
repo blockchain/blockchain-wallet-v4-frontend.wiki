@@ -13,7 +13,7 @@
 
 ### Languages/Localization
 * [Localization](https://github.com/blockchain/blockchain-wallet-v4-frontend/wiki/Localization)
-* [Managing Translations]()
+* [Managing Translations](https://github.com/blockchain/blockchain-wallet-v4-frontend/wiki/Managing-Translations)
 
 ### Further Reading
 * [Functional Programming Jargon](https://github.com/hemanth/functional-programming-jargon)
