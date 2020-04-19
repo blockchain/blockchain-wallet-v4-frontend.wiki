@@ -10,10 +10,6 @@ In VSCode go to cmd+opt+p -> Preferences: Configure User Snippets -> typescriptr
   "body": [
     "import React from 'react'",
     "",
-    "type Props = {",
-    "  ",
-    "}",
-    "",
     "const $1: React.FC<Props> = () => {",
     "  return (",
     "    <div>",
@@ -22,11 +18,15 @@ In VSCode go to cmd+opt+p -> Preferences: Configure User Snippets -> typescriptr
     "  )",
     "}",
     "",
+    "type Props = {",
+    "  ",
+    "}",
+    "",
     "export default $1",
     ""
   ],
   "description": "TypeScript React FC"
-}"
+}
 ```
 
 ### TypeScript React Pure Component (for Remote Types)
