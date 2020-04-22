@@ -35,10 +35,10 @@ In VSCode go to cmd+opt+p -> Preferences: Configure User Snippets -> typescriptr
 "TypeScript React Redux PC": {
   "prefix": "tsrreduxpc",
   "body": [
-    "import { connect } from 'react-redux'",
+  "import { connect, ConnectedProps } from 'react-redux'",
     "import { Dispatch } from 'redux'",
     "import { RootState } from 'data/rootReducer'",
-    "import React, { PureComponent, ConnectedProps } from 'react'",
+    "import React, { PureComponent } from 'react'",
     "",
     "class $1 extends PureComponent<Props, State> {",
     "  state = {}",
