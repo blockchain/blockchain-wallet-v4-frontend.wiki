@@ -2,7 +2,7 @@
 
 All data loaded asynchronously to the Wallet is treated as a RemoteDataType by convention. Some components require multiple data sources to load before being displayed. Take for example the `CRYPTO_SELECTION` SimpleBuy step:
 
-![Crypto selection](https://i.ibb.co/RvkjSYg/Screenshot-at-Jul-16-10-53-37.png)
+![Crypto selection](https://i.ibb.co/LZQvMp5/Screenshot-at-Jul-16-10-48-54.png)
 
 This component is comprised of at least 3 data types:
 
@@ -81,12 +81,27 @@ export const getData = state => {
       // Extract the 'successful' data types from our Remote Types
       pairs: ExtractSuccess<typeof pairsR>,
       rates: ExtractSuccess<typeof ratesR>
-      price24Hr: ExtractSuccess<typeof price24HrR>
+      price24H: ExtractSuccess<typeof price24HrR>
     ) => ({
-      eligibility,
       pairs,
-      supportedCoins
+      rates,
+      price24H
     })
   )(eligibilityR, pairsR, supportedCoinsR)
 }
 ```
+
+Because of our custom type definition for `lift`. TypeScript will interpret the return type of `getData` as:
+
+```
+RemoteDataType<any, {
+  pairs: SBPairType[];
+  rates: RatesType;
+  price24H: {
+    change: string;
+    movement: PriceMovementDirType;
+  };
+}>
+```
+
+Success!!
