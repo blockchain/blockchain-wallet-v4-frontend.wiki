@@ -2,7 +2,7 @@
 
 All data loaded asynchronously to the Wallet is treated as a RemoteDataType by convention. Some components require multiple data sources to load before being displayed. Take for example the `CRYPTO_SELECTION` SimpleBuy step:
 
-![Crypto selection](https://i.ibb.co/LZQvMp5/Screenshot-at-Jul-16-10-48-54.png)
+![Crypto selection](https://i.ibb.co/HKdjCwy/Screenshot-at-Jul-16-11-39-57.png)
 
 This component is comprised of at least 3 data types:
 
