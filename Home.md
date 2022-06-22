@@ -5,6 +5,7 @@
 
 ### Architecture
 * [Architecture Overview](https://github.com/blockchain/blockchain-wallet-v4-frontend/wiki/Architecture-Overview)
+* [Remote Data Exercise (codeamigo)](https://codeamigo.dev/lessons/160)
 * [Typing Remote Data](https://github.com/blockchain/blockchain-wallet-v4-frontend/wiki/Typing-Remote-Data)
 * [Best Practices (Frontend)](https://github.com/blockchain/blockchain-wallet-v4-frontend/wiki/Best-Practices-(Frontend))
 
